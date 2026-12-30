@@ -1,7 +1,7 @@
 .Track {
   display: flex;
   align-items: center;
-  border-bottom: 1px solid rgba(256, 256, 256, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.8);
 }
 
 .Track-action {
@@ -9,10 +9,13 @@
   padding: .5rem;
   font-size: 1.05rem;
   transition: color .25s;
+  border: 0;
+  background-color: transparent;
+  color: #fff;
 }
 
 .Track-action:hover {
-  color: rgba(265, 265, 265, .5);
+  color: rgba(255, 255, 255, 0.5);
 }
 
 .Track-information {
@@ -30,5 +33,5 @@
 .Track-information p {
   font-size: .83rem;
   font-weight: 300;
-  color: rgba(256, 256, 256, 0.8);
+  color: rgba(255, 255, 255, 0.8);
 }

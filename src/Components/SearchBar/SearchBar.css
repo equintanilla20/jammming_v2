@@ -21,17 +21,21 @@
   outline: none;
 }
 
-.SearchBar a {
+.SearchButton {
   cursor: pointer;
   width: 8.11rem;
   padding: .77rem 0;
+  border: 0;
   border-radius: 54px;
   background-color: #010c3f;
   text-align: center;
+  font-family: inherit;
   font-size: .833rem;
+  font-weight: 500;
+  color: #fff;
   transition: background-color .25s;
 }
 
-.SearchBar a:hover {
+.SearchButton:hover {
   background-color: rgba(108, 65, 233, .7);
 }
