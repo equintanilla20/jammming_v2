@@ -8,9 +8,16 @@ html {
   font-size: 18px;
 }
 
-h1 {
-  padding: .77rem 0;
+.App-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .77rem 1.5rem;
   background-color: #010c3f;
+}
+
+h1 {
   text-align: center;
   font-family: 'Poppins', sans-serif;
   font-size: 1.88rem;
@@ -19,6 +26,33 @@ h1 {
 
 h1 .highlight {
   color: #6c41ec;
+}
+
+.Repo-link {
+  position: absolute;
+  right: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .45rem .9rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 54px;
+  background-color: rgba(108, 65, 233, 0.25);
+  font-family: 'Work Sans', sans-serif;
+  font-size: .8rem;
+  font-weight: 500;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color .25s, border-color .25s;
+}
+
+.Repo-link:hover {
+  background-color: rgba(108, 65, 233, 0.7);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.Repo-icon {
+  flex-shrink: 0;
 }
 
 h2 {
@@ -49,5 +83,16 @@ h2 {
   .App-playlist {
     align-items: center;
     flex-direction: column;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .App-header {
+    justify-content: space-between;
+    padding: .77rem 1rem;
+  }
+
+  .Repo-link {
+    position: static;
   }
 }

@@ -92,4 +92,11 @@ describe('App', () => {
       'Daft Punk'
     );
   });
+
+  it('renders the Back to repo link pointing to the GitHub repository', () => {
+    render(<App />);
+
+    const repoLink = screen.getByRole('link', { name: /Back to repo/i });
+    expect(repoLink).toHaveAttribute('href', 'https://github.com/equintanilla20/jammming_v2');
+  });
 });
